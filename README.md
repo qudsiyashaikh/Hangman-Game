@@ -1,3 +1,4 @@
+<img width="642" height="452" alt="Screenshot 2026-11-27 150244" src="https://github.com/user-attachments/assets/a540aca3-45a5-41f3-8c4b-e7d8e6136679" />
 # 🎯 Hangman Game 
 
 A browser-based **Hangman** word-guessing game built with **Django** as part of my **60-Day Unique Python Projects Challenge**. Players guess one letter at a time to reveal the hidden word before running out of lives.
