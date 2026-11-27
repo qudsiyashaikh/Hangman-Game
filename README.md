@@ -1,4 +1,4 @@
-# 🎯 Hangman Game (Django Edition)
+# 🎯 Hangman Game 
 
 A browser-based **Hangman** word-guessing game built with **Django** as part of my **60-Day Unique Python Projects Challenge**. Players guess one letter at a time to reveal the hidden word before running out of lives.
 
